@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color: #05353d;
+    background-size:cover;
+    background-position:center;
+    min-height:100vh;
+    color:rgb(255, 255, 255);
+}
+
+header{
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:rgb(54, 21, 240);
+    margin-bottom:20px;
+}
+
+.top-controls{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+#currency{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+}
+
+.cart-icon{
+    font-weight:bold;
+    background:#111;
+    padding:10px 15px;
+    border-radius:10px;
+}
+
+.shop{
+    display:flex;
+    justify-content:center;
+    padding:50px 20px;
+}
+
+.product-card{
+    width:350px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:20px;
+}
+
+.image-box{
+    height:300px;
+    background:#222;
+    border-radius:15px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.image-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.price{
+    color:gold;
+    font-size:24px;
+    margin:15px 0;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    margin-top:5px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.add-cart{
+    background:gold;
+}
+
+.whatsapp-btn{
+    background:#25D366;
+    color:white;
+}
